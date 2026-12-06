@@ -1,7 +1,7 @@
 **Submission Header:** Problem 5 - Autonomous Portfolio Management System  
 **Candidate Name:** Sarvesh Kumaar  
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE2133  
-**GitHub Repository Link:** https://github.com/sarveshkumaar0401/YUBI_agent.git  
+**GitHub Repository Link:** https://github.com/sarveshkumaar0401/yubi-challenge-portfolio-agents.git  
 **Target Commit Hash:** eb4de5f2d2db69ee5042c006b92521905a97d2a3  
 
 ## 1. Problem Definition

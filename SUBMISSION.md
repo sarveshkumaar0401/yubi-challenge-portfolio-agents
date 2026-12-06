@@ -2,7 +2,7 @@
 **Candidate Name:** Sarvesh Kumaar  
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE2133  
 **GitHub Repository Link:** https://github.com/sarveshkumaar0401/yubi-challenge-portfolio-agents.git  
-**Target Commit Hash:** eb4de5f2d2db69ee5042c006b92521905a97d2a3  
+**Target Commit Hash:** a6d2c9133eb7fcccb8a41afa1936c05b9b86d00a 
 
 ## 1. Problem Definition
 This system continuously rebalances 50 client portfolios across shifting market regimes while guaranteeing zero regulatory or suitability violations. Unlike non-deterministic LLM decisions, it pairs regime-aware quantitative agents with a deterministic mathematical compliance firewall over a 504-day (2-year) horizon.
